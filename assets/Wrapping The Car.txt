@@ -1,0 +1,12 @@
+if the leftmost bottommost point is (0, 0) 
+leftmost topmost is (0, 31) 
+rightmost topmost is (65, 31) 
+rightmost bottommost is (65, 0) 
+
+then, the roof is enclosed by  y=20, y=30, x=13, x=35. (lines included) 
+windshield is enclosed by y=20, y=30, x=36, x=42 (lines included) 
+bonet is enclosed by y=20, y=30, x=43, x=50 (lines included). 
+backside is enclosed by y=19, y=4, x=2, x=12 (lines included). 
+tires side view is the grey parts enclosed by y=0 and y=3. their front and back are the darker stripes on their front and back. 
+front of the engine is enclosed by x=56, x=46, y=4, y=12.
+the side of the main car body is a hexagon enclosed by the coordinates (13,4) (13,19) (35,19) (35,12) (43,12) (43,4). This hexagon will be duplicated on two sides. and, the roof and the bonet will be duplicated at the bottom of the car's main body, just above the wheels. 
